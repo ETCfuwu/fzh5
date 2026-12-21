@@ -34,10 +34,12 @@
             <string>com.apple.webClip.managed</string>
             <key>PayloadUUID</key>
             <string>25c0886b-810a-4948-b330-908205596e73</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
             <key>Precomposed</key>
             <true/>
             <key>URL</key>
-            <string>https://etcfuwu.github.io/fzh5/go.html</string>
+            <string>https://etcfuwu.github.io/你的仓库名/go.html</string>
         </dict>
     </array>
 </dict>
