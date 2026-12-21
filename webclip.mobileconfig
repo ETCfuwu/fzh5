@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadDisplayName</key>
+    <string>服务入口</string>
+    <key>PayloadDescription</key>
+    <string>网页服务快捷入口</string>
+    <key>PayloadIdentifier</key>
+    <string>com.k8k7.webclip.profile</string>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>这里放第一个UUID</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>FullScreen</key>
+            <true/>
+            <key>IsRemovable</key>
+            <true/>
+            <key>Label</key>
+            <string>服务中心</string>
+            <key>PayloadDescription</key>
+            <string>打开网页服务</string>
+            <key>PayloadDisplayName</key>
+            <string>服务中心</string>
+            <key>PayloadIdentifier</key>
+            <string>com.k8k7.webclip.item</string>
+            <key>PayloadType</key>
+            <string>com.apple.webClip.managed</string>
+            <key>PayloadUUID</key>
+            <string>这里放第二个UUID</string>
+            <key>Precomposed</key>
+            <true/>
+            <key>URL</key>
+            <string>https://你的用户名.github.io/仓库名/go.html</string>
+        </dict>
+    </array>
+</dict>
+</plist>
