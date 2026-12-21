@@ -11,7 +11,7 @@
     <key>PayloadType</key>
     <string>Configuration</string>
     <key>PayloadUUID</key>
-    <string>这里放第一个UUID</string>
+    <string>71f86932-9d41-40b8-9745-38267c42a010</string>
     <key>PayloadVersion</key>
     <integer>1</integer>
 
@@ -33,11 +33,11 @@
             <key>PayloadType</key>
             <string>com.apple.webClip.managed</string>
             <key>PayloadUUID</key>
-            <string>这里放第二个UUID</string>
+            <string>25c0886b-810a-4948-b330-908205596e73</string>
             <key>Precomposed</key>
             <true/>
             <key>URL</key>
-            <string>https://你的用户名.github.io/仓库名/go.html</string>
+            <string>https://etcfuwu.github.io/fzh5/go.html</string>
         </dict>
     </array>
 </dict>
